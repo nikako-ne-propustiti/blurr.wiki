@@ -1,0 +1,12 @@
+- Faza 1:
+  - [Nacrt projektnog zadatka](./Nacrt_projektnog_zadatka)
+- Faza 2:
+  - TODO
+- Faza 3:
+  - Logovi inspektora
+  - [Izveštaj o defektima](./Izveštaj_o_defektima)
+  - [Izveštaj sa sastanka FR tima](./Izveštaj_sa_sastanka_FR_tima)
+- Faza 4:
+  - [Specifikacija baze podataka](./Specifikacija_baze_podataka)
+- Faza 5:
+  - [Korišćeni alati](./Korišćeni_alati)
