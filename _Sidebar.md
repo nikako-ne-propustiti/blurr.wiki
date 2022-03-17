@@ -1,7 +1,18 @@
 - Faza 1:
   - [Nacrt projektnog zadatka](./Nacrt-projektnog-zadatka)
 - Faza 2:
-  - TODO
+  - [Pravljenje objave](./Pravljenje-objave)
+  - [Brisanje objave](./Brisanje-objave)
+  - [Sviđanje objave](./Sviđanje-objave)
+  - [Pravljenje komentara](./Pravljenje-komentara)
+  - [Sviđanje komentara](./Sviđanje-komentara)
+  - [Odgovaranje na komentar](./Odgovaranje-na-komentar)
+  - [Registracija korisnika](./Registracija-korisnika)
+  - [Prijavljivanje korisnika](./Prijavljivanje-korisnika)
+  - [Pregled profila korisnika](./Pregled-profila-korisnika)
+  - [Praćenje korisnika](./Praćenje-korisnika)
+  - [Izlistavanje objava](./Izlistavanje-objava)
+  - [Kontrola objava](./Kontrola-objava)
 - Faza 3:
   - Logovi inspektora
   - [Izveštaj o defektima](./Izveštaj-o-defektima)
