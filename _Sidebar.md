@@ -1,5 +1,5 @@
 - Faza 1:
-  - [Nacrt projektnog zadatka](./Nacrt-projektnog-zadatka)
+  - [Nacrt projektnog zadatka](./faza-1/Nacrt-projektnog-zadatka)
 - Faza 2:
   - [Pravljenje objave](./Pravljenje-objave)
   - [Brisanje objave](./Brisanje-objave)
