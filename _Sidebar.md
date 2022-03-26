@@ -1,6 +1,6 @@
 - Faza 1:
   - [Nacrt projektnog zadatka](./Nacrt-projektnog-zadatka)
-- Faza 2:
+- [Faza 2](./Faza-2.md):
   - [Pravljenje objave](./Pravljenje-objave)
   - [Brisanje objave](./Brisanje-objave)
   - [Sviđanje objave](./Sviđanje-objave)

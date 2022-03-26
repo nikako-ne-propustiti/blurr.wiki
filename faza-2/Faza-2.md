@@ -1,0 +1,11 @@
+## Napomene u vezi sa prototipom
+- **Aplikacija ne čuva nikakve podatke.** Ovo znači da šta god uradite, neće se ništa sačuvati niti promeniti na serveru ili u bazi. To takođe znači da će vam na mestima biti prikazivani podaci koji ubrzo nestanu.
+- Prijavljivanje se radi sa kredencijalima `admin`/`admin` (simulira administratorski nalog). Ukoliko treba da se prijavite sa nekim drugim kredencijalima (na primer `alex`, kako biste mogli da obrišete neku objavu), možete se registrovati (što vas odmah zatim i prijavljuje kao tog korisnika). Trenutno nije moguće odjavljivanje, pa je potrebno da koristite incognito mode kako biste koristili neki drugi nalog, ili da očistite svoj Local Storage.
+- Prototip trenutno nije responzivan, ali se očekuje da konačni proizvod bude.
+- Ne vidi se cenzurisanje komentara i zamagljenje slika, ali je u izlistavanjima objava dodat neki nivo zamagljenja.
+- Ukoliko želite da vidite kako izgleda glavna strana za korisnika koji ne prati nijednog drugog korisnika, posetite je sa `?nofollow=1` u URL ([primer](https://blurr.social/?nofollow=1)).
+- Aplikacija trenutno koristi backend kako bi simulirala pravo okruženje u situacijama poput prijave, registracije i pregleda objava. Backend se pokreće na Azure App Service i može se desiti da, ukoliko se neko vreme ne koristi, mu treba dva do tri minuta da se uključi.
+- Prototip trenutno ne proverava ograničenje po pitanju rezolucije slike, jer se tako nešto očekuje da radi backend.
+- Nije implementirana funkcionalnost izmene naloga. Trenutno ne postoji ni SSU za to, ali se očekuje da na taj deo bude dodat interfejs u fazi razvoja.
+- Za simulaciju nepostojećeg naloga, posetite stranicu `/noacc` ([primer](https://blurr.social/noacc)).
+- Nakon pravljenja objave se preusmerava na `/p/mypost`, jer se napravljena objava nigde ne čuva.
