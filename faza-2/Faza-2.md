@@ -1,4 +1,6 @@
 ## Napomene u vezi sa prototipom
+- **Prototip se može naći uživo na [blurr.social](https://blurr.social).** Ukoliko radite formalnu inspekciju, verovatno će vam ovako biti najlakše da radite.
+- Prototip koji je poslat zahteva pokretanje veb servera u korenom direktorijumu prototipa. Na primer, možete da pokrenete Python-ov ugrađeni HTTP server preko `python -m http.server` komande.
 - **Aplikacija ne čuva nikakve podatke.** Ovo znači da šta god uradite, neće se ništa sačuvati niti promeniti na serveru ili u bazi. To takođe znači da će vam na mestima biti prikazivani podaci koji ubrzo nestanu.
 - Prijavljivanje se radi sa kredencijalima `admin`/`admin` (simulira administratorski nalog). Ukoliko treba da se prijavite sa nekim drugim kredencijalima (na primer `alex`, kako biste mogli da obrišete neku objavu), možete se registrovati (što vas odmah zatim i prijavljuje kao tog korisnika). Trenutno nije moguće odjavljivanje, pa je potrebno da koristite incognito mode kako biste koristili neki drugi nalog, ili da očistite svoj Local Storage.
 - Prototip trenutno nije responzivan, ali se očekuje da konačni proizvod bude.
