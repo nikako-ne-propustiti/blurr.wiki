@@ -1,0 +1,63 @@
+# Uvod
+
+## Rezime
+
+Definisanje scenarija upotrebe funkcionalnosti pravljenja komentara.
+
+## Namena dokumenta i ciljne grupe
+
+Dokument je namenjen svim članovima projektnog tima i asistentima na
+predmetu kao klijentima aplikacije koja se izrađuje.
+
+## Reference
+
+1.  [Projektni zadatak](https://github.com/KockaAdmiralac/PSI/wiki/Nacrt-projektnog-zadatka)
+2.  [Uputstvo za pisanje specifikacije scenarija upotrebe funkcionalnosti](http://si3psi.etf.rs/materijali/projekat/faza2/Uputstvo_za_predaju_SSU_i_prototipa.pdf)
+3.  Guidelines -- Use Case, Rational Unified Process 2000
+4.  Guidelines -- Use Case Storyboard, Rational Unified Process 2000
+
+## Otvorena pitanja
+|Redni broj|Opis                         |Rešenje
+|----------|-----------------------------|-------------------------------
+| 1        |Šta se dešava ukoliko korisnik komentariše objavu koju originalni postavljač u tom trenutku briše?| Računa se na to da neki deo sistema (baza podataka ili veb server) vodi računa o tome.
+| 2        |                             | 
+| 3        |                             | 
+| 4        |                             | 
+
+# Scenario pravljenja komentara
+
+## Kratak opis
+
+U zavisnosti od uloge koje ima, korisnik može komentarisati objavu.
+Ukoliko korisnik nije prijavljen (tj. gost je) ne može komentarisati
+objavu i preusmeren je na formu za prijavljivanje pri pokušaju
+komentarisanja. Prijavljeni korisnik, bez obzira na to da li je
+otključao sliku na objavi ili ne, može komentarisati objavu.
+
+## Tok događaja
+
+### Prijavljeni korisnik pravi komentar
+
+1.  Korisnik pritiska sekciju za unos komentara na objavi koju želi da komentariše
+2.  Korisniku je, nakon unetog komentara koji nije prazan, omogućeno da pritisne dugme *Post* nakon čega se komentar dodaje na vrh sekcije komentara
+
+### Neprijavljeni korisnik pravi komentar
+
+Prvi korak je isti kao u prethodnom scenariju.
+
+2.  Korisniku je, nakon unetog komentara koji nije prazan, omogućeno da pritisne dugme *Post* nakon čega se preusmerava na formu za prijavljivanje
+3.  Nakon prijave, korisnik se automatski vraća na objavu koju je želeo da komentariše. Nadalje je sve isto kao u scenariju *Prijavljeni korisnik odgovara na komentar*
+
+## Posebni zahtevi
+
+Ne postoje posebni zahtevi.
+
+## Preduslovi
+
+Da bi korisnik mogao odgovarati na objavu ili komentar, potrebno je da
+bude prijavljen.
+
+## Posledice
+
+Posledice pravljenja komentara su ubacivanje komentara u bazu podataka i
+prikaz komentara u pregledu objave.
