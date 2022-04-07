@@ -14,9 +14,21 @@
   - [Izlistavanje objava](./Izlistavanje-objava)
   - [Kontrola objava](./Kontrola-objava)
 - Faza 3:
-  - Logovi inspektora
+  - Logovi inspektora:
+    1. [Prijava](./Prijava)
+    2. [Registracija](./Registracija)
+    3. [Pretraga recepata](./Pretraga-recepata)
+    4. [Ocenjivanje recepata](./Ocenjivanje-recepata)
+    5. [Pregled recepata](./Pregled-recepata)
+    6. [Ažuriranje namirnica](./Ažuriranje-namirnica)
+    7. [Dodavanje novog recepta](./Dodavanje-novog-recepta)
+    8. [Dodavanje recepta u omiljene](./Dodavanje-recepta-u-omiljene)
+    9. [Komentarisanje recepata](./Komentarisanje-recepata)
+    10. [Lista recepata na osnovu namirnica kod kuće](./Lista-recepata-na-osnovu-namirnica-kod-kuće)
+    11. [Brisanje recepata](./Brisanje-recepata)
+    12. [Brisanje komentara](./Brisanje-komentara)
   - [Izveštaj o defektima](./Izveštaj-o-defektima)
-  - [Izveštaj sa sastanka FR tima](./Izveštaj-sa-sastanka-FR-tima)
+  - [Izveštaj sa FR sastanka](./Izveštaj-sa-FR-sastanka)
 - Faza 4:
   - [Specifikacija baze podataka](./Specifikacija-baze-podataka)
 - Faza 5:
