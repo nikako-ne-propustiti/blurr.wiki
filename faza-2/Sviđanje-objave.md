@@ -55,8 +55,7 @@ Nema posebnih zahteva.
 
 ## Preduslovi
 
-Da bi korisnik mogao označiti objavu za sviđanje potrebno je da bude
-prijavljen.
+Da bi korisnik mogao označiti da mu se objava sviđa potrebno je da bude prijavljen.
 
 ## Posledice
 
