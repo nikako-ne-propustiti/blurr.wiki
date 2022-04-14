@@ -11,3 +11,5 @@
 - Nije implementirana funkcionalnost izmene naloga. Trenutno ne postoji ni SSU za to, ali se očekuje da na taj deo bude dodat interfejs u fazi razvoja.
 - Za simulaciju nepostojećeg naloga, posetite stranicu `/noacc` ([primer](https://blurr.social/noacc)).
 - Nakon pravljenja objave se preusmerava na `/p/mypost`, jer se napravljena objava nigde ne čuva.
+- Verifikacija pravih tipova fajlova (bez obzira na ekstenziju) izvršavaće se na strani servera, pa nije implementirana u prototipu.
+- Na stranici pregleda profila postoji 10% šansi da neka slika bude odmagljena, simulirajući slike koje je korisnik sam odmaglio.

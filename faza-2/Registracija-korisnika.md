@@ -75,6 +75,10 @@ korisnika, ali i pored toga nije nemoguće poslati duže podatke.
 Ukoliko korisnik dođe na stranicu za registraciju a već je prijavljen,
 preusmerava se na glavnu stranu, odnosno na stranu sa koje je došao.
 
+### Korisnik ne unosi podatke
+
+Ukoliko korisnik ne unese podatke u sva polja, prikazuje mu se greška kako treba uneti sve podatke.
+
 ## Posebni zahtevi
 
 Nakon registracije korisnika njegova lozinka u bazi mora biti čuvana

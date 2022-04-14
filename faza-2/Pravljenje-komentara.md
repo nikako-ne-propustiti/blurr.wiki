@@ -55,7 +55,7 @@ Ne postoje posebni zahtevi.
 ## Preduslovi
 
 Da bi korisnik mogao odgovarati na objavu ili komentar, potrebno je da
-bude prijavljen.
+bude prijavljen. Gost objavi može pristupati direktnom vezom do objave, koja može da mu bude poslata od strane nekog prijavljenog korisnika.
 
 ## Posledice
 

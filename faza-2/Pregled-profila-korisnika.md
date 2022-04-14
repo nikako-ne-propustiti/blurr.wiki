@@ -103,7 +103,7 @@ pri dolasku do dna stranice dodatno učitava još objava.
 
 Neke funkcionalnosti stranice zavise od uloge korisnika. Ako je korisnik
 ulogovan, omogućava se opcija praćenja korisnika. Ako je korisnik na
-stranici svog naloga, omogućava se promena profilne slike.
+stranici svog naloga, omogućava se promena profilne slike. Ako je korisnik gost, pregledu profila može pristupiti direktnom vezom do profila, koja može da mu bude poslata od strane nekog prijavljenog korisnika. Korisnik pregledu svog profila može pristupiti direktnom vezom, ili posećivanjem drugih veza do njegovog profila (npr. veze do profila na svom komentaru ili objavi).
 
 ## Posledice
 
